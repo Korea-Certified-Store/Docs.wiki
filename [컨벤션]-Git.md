@@ -2,6 +2,8 @@
 브랜치 내용 == PR 제목 == 이슈 제목 (다 영어)
 
 # 브랜치
+
+## 브랜치 네이밍
     
 ### feature
 네이밍 : feature/내용(#이슈번호)
@@ -27,7 +29,7 @@ ex. hotfix/fix-some-errors(#3)
 feat, fix, refactor, docs, build, test
 
 ### feat
-목적 : 새로운 기능 구현
+목적 : 기능 관련
 
 ### fix
 목적 : 오류나 버그 수정
@@ -43,3 +45,11 @@ feat, fix, refactor, docs, build, test
 
 ### test
 목적 : 테스트 코드 관련
+
+## 커밋 네이밍
+Action : 내용
+
+ex) feat : add chicken
+
+
+
