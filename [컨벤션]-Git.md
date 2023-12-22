@@ -7,7 +7,7 @@
     
 ### feature
 네이밍 : feature/내용(#이슈번호)
-- 내용 : skewer case  
+- 내용 : skewer case 로 영어로 작성합니다.  
 
 ex. feature/add-testing-codes(#1)
 ### release
@@ -47,9 +47,16 @@ feat, fix, refactor, docs, build, test
 목적 : 테스트 코드 관련
 
 ## 커밋 네이밍
-Action : 내용
+Action : 내용 (#번호)
+- 내용 : 영어로 작성, 시작은 동사, 소문자로 작성하며 고유명사의 경우 대문자 허용
+- " : " 콜론 앞 뒤로 공백 넣기
+- " (#번호)" 이슈 번호 앞에 공백 넣기
 
-ex) feat : add chicken
+ex) feat : add UITableView (#123)
+
+### 참고
+Body 는 따로 적지 않습니다.
+
 
 
 
