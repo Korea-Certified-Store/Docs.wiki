@@ -7,7 +7,7 @@
 
 ## 상황 및 문제 설명
 
-사용성과 개발의 편리함을 고려하여 Deployment Minimum Target을 설정한다.
+사용성과 개발의 편리함을 고려하여 Minimum Deployment Target을 설정한다.
 
 <img width="342" alt="image" src="https://github.com/Korea-Certified-Store/iOS/assets/128480641/727c0a24-38b6-4a53-a1cc-349de4429edf">
 
