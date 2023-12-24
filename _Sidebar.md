@@ -11,7 +11,7 @@
     
 <h2> 개발 문서 </h2>
 <ul>
-    <li><a href="https://github.com/Korea-Certified-Store/Docs/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC">기술적 고민</a></li>
+    <li><a href="https://github.com/Korea-Certified-Store/Docs/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EA%B3%A0%EB%AF%BC">의사 결정</a></li>
     <li><a href="">학습</a></li>
     <li><a href="">기획서</a></li>
     <li><a href="">백로그</a></li>
