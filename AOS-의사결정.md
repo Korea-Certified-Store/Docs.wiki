@@ -1,1 +1,1 @@
-기술스택
+<a href="https://github.com/Korea-Certified-Store/Docs/wiki/%5BAOS%5D-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">아키텍처</a>
