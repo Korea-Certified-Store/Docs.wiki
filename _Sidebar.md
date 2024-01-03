@@ -13,7 +13,7 @@
 <ul>
     <li><a href="https://github.com/Korea-Certified-Store/Docs/wiki/iOS-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95">iOS 의사결정</a></li>
     <li><a href="https://github.com/Korea-Certified-Store/Docs/wiki/AOS-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95">AOS 의사결정</a></li>
-    <li><a href="">Backend 의사결정</a></li>
+    <li><a href="https://github.com/Korea-Certified-Store/Docs/wiki/Backend-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95">Backend 의사결정</a></li>
     <li><a href="">DevOps 의사결정</a></li>
     <li><a href="">학습</a></li>
     <li><a href="">기획서</a></li>
